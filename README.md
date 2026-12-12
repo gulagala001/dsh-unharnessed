@@ -1,6 +1,6 @@
 # DSH Unharnessed
 
-> **[DSH 0.3.0 RC1 · 0.3.2](https://github.com/gulagala001/dsh-unharnessed/releases/latest)** · 请下载 RC1 的 .tgz 包。下方旧版安装链接供 DSH 0.2.2 使用。
+> **[DSH 0.3.0 RC1 · 0.3.2](https://github.com/gulagala001/dsh-unharnessed/releases/latest)** · 旧版 DSH 请使用[历史发行包](https://github.com/gulagala001/dsh-unharnessed/releases)。
 
 [English](README_EN.md)
 
@@ -13,15 +13,15 @@
 在 **插件 → 添加插件** 中粘贴安装包地址：
 
 ```text
-https://github.com/gulagala001/dsh-unharnessed/releases/download/v0.3.1-dsh.0.2.2-rc.3/dsh-unharnessed-0.3.1-dsh.0.2.2-rc.3.tgz
+https://github.com/gulagala001/dsh-unharnessed/releases/download/v0.3.2-dsh.0.3.0-rc.1/dsh-unharnessed-0.3.2-dsh.0.3.0-rc.1.tgz
 ```
 
 然后在新聊天的 Agent 预设中选择 **Unharnessed**。已有聊天可能沿用启动时的插件修订，更新后新建聊天或正常重启 DSH。
 
 | 使用范围 | 要求 |
 | --- | --- |
-| 宿主 | DSH Desktop 0.2.2-rc.3 |
-| 运行环境 | Node.js 24.9.0+，已有 Python 3.11+ |
+| 宿主 | DSH Desktop 0.3.0-rc.1 |
+| 运行环境 | Node.js 24.22.3 (24.x) / ≥26.13.1，已有 Python 3.11+ |
 | Python | 默认优先使用 DSH Desktop 自带解释器；内核和 dill 随插件提供 |
 
 先试：让它“用 Python 算出 1 到 100 的平方和，并把结果保存在变量里”。

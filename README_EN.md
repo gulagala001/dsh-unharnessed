@@ -1,6 +1,6 @@
 # DSH Unharnessed
 
-> **[DSH 0.3.0 RC1 · 0.3.2](https://github.com/gulagala001/dsh-unharnessed/releases/latest)** · Use the RC1 .tgz asset. The installation links below are for DSH 0.2.2.
+> **[DSH 0.3.0 RC1 · 0.3.2](https://github.com/gulagala001/dsh-unharnessed/releases/latest)** · For earlier DSH versions, use a [matching release](https://github.com/gulagala001/dsh-unharnessed/releases).
 
 [简体中文](README.md)
 
@@ -13,15 +13,15 @@ Use one persistent Python tool in DeepSeek Harness for coding, background comman
 Paste this package URL into **Plugins → Add plugin**:
 
 ```text
-https://github.com/gulagala001/dsh-unharnessed/releases/download/v0.3.1-dsh.0.2.2-rc.3/dsh-unharnessed-0.3.1-dsh.0.2.2-rc.3.tgz
+https://github.com/gulagala001/dsh-unharnessed/releases/download/v0.3.2-dsh.0.3.0-rc.1/dsh-unharnessed-0.3.2-dsh.0.3.0-rc.1.tgz
 ```
 
 Select **Unharnessed** in a new chat. Existing chats can retain their original plugin revision; start a new chat or restart DSH normally after an update.
 
 | Supported environment | Requirement |
 | --- | --- |
-| Host | DSH Desktop 0.2.2-rc.3 |
-| Runtime | Node.js 24.9.0+, existing Python 3.11+ |
+| Host | DSH Desktop 0.3.0-rc.1 |
+| Runtime | Node.js 24.22.3 (24.x) / ≥26.13.1, existing Python 3.11+ |
 | Python | Uses the Desktop interpreter when available; kernel and dill are included |
 
 Try asking it to calculate the sum of squares from 1 to 100 and save the result in a variable.
