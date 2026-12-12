@@ -1,6 +1,6 @@
 # DSH Unharnessed
 
-> **The local development build targets DSH 0.3.0 Alpha 1.**  The release links and requirements below describe the previous public build.
+> **[DSH 0.3.0 RC1 · 0.3.2](https://github.com/gulagala001/dsh-unharnessed/releases/latest)** · Use the RC1 .tgz asset. The installation links below are for DSH 0.2.2.
 
 [简体中文](README.md)
 

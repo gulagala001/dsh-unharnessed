@@ -1,3 +1,29 @@
+# DSH Unharnessed 0.3.2 · DSH 0.3.0-rc.1
+
+[中文](#zh-032) · [English](#en-032)
+
+<a id="zh-032"></a>
+
+## 中文
+
+- 改进 Python 集成生命周期及通知回执。
+- 适配 DSH 0.3.0 RC1。旧版 0.2.2 请使用对应的历史发行包。
+
+<a id="en-032"></a>
+
+## English
+
+- Improved Python integration lifecycle and notification receipts.
+- Targets DSH 0.3.0 RC1. For DSH 0.2.2, use the corresponding earlier release.
+
+## 安装 / Installation
+
+DSH **0.3.0-rc.1** · Node.js **^24.22.3 || >=26.13.1**
+
+[固定安装包 / Install package](https://github.com/gulagala001/dsh-unharnessed/releases/download/v0.3.2-dsh.0.3.0-rc.1/dsh-unharnessed-0.3.2-dsh.0.3.0-rc.1.tgz) · [SHA256SUMS](https://github.com/gulagala001/dsh-unharnessed/releases/download/v0.3.2-dsh.0.3.0-rc.1/SHA256SUMS)
+
+---
+
 # DSH Unharnessed 0.3.1 · DSH 0.2.2-rc.3
 
 [中文](#zh-031) · [English](#en-031)
