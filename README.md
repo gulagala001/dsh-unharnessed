@@ -1,5 +1,7 @@
 # DSH Unharnessed
 
+> **本地开发版支持 DSH 0.3.0 Alpha 1。** 下方发布链接和版本要求对应此前的公开版本。
+
 [English](README_EN.md)
 
 [![GitHub 累计发行下载](https://img.shields.io/github/downloads/gulagala001/dsh-unharnessed/total?label=GitHub%20release%20downloads)](https://github.com/gulagala001/dsh-unharnessed/releases)

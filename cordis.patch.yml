@@ -8,7 +8,9 @@
         order: 20
         plugins:
           - id: native-executor
-            name: '@deepseek-ai/dsh-tool-executor-native'
+            name: '@deepseek-ai/dsh-agent-tool-presentation'
+            config:
+              mode: native
           - id: agent-instructions
             name: '@deepseek-ai/dsh-agent-instructions'
             config:

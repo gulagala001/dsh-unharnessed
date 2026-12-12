@@ -1,5 +1,7 @@
 # DSH Unharnessed
 
+> **The local development build targets DSH 0.3.0 Alpha 1.**  The release links and requirements below describe the previous public build.
+
 [简体中文](README.md)
 
 [![GitHub release downloads](https://img.shields.io/github/downloads/gulagala001/dsh-unharnessed/total?label=GitHub%20release%20downloads)](https://github.com/gulagala001/dsh-unharnessed/releases)
